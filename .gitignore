@@ -1,0 +1,11 @@
+build/
+toolchain/
+bench/
+tests/fixtures/
+__pycache__/
+*.pyc
+*.log
+*.pid
+.rocprofv3/
+full/*.json
+!full/placement.json

@@ -1,0 +1,10 @@
+[Unit]
+Description=NemoChonk native engine (2x R9700 + Strix Halo) on :8735
+
+[Service]
+Type=simple
+ExecStart=%h/.venvs/inkling-halo/bin/python %h/Projects/nemochonk-engine/scripts/native_server.py --port 8735
+# Only the server gets SIGTERM; it cancels the request and lets the engine free the GPUs.
+KillMode=mixed
+# A stop during loading waits until the weights are loaded.
+TimeoutStopSec=240

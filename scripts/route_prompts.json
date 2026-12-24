@@ -1,0 +1,38 @@
+{
+  "fit": [
+    "Explain how a refrigerator moves heat from a cold space to a warm room.",
+    "Write a Python function that merges overlapping intervals and explain its complexity.",
+    "Summarise the causes of the First World War in one paragraph.",
+    "A train leaves at 09:40 and arrives at 13:05, stopping for 25 minutes. How long was it moving?",
+    "Schreibe eine kurze E-Mail, in der du einen Termin auf nächste Woche verschiebst.",
+    "Write a C++ RAII wrapper for a POSIX file descriptor, including move semantics.",
+    "What are the side effects of ibuprofen, and who should avoid it?",
+    "Write a short poem about a lighthouse in winter.",
+    "Explique la différence entre l'imparfait et le passé composé avec des exemples.",
+    "Give me a SQL query that finds the three best-selling products per region from a sales table.",
+    "Prove that the square root of 2 is irrational.",
+    "Plan a three-day trip to Lisbon for a family with two small children.",
+    "What does this log line mean, and what should I check first?\n\nkernel: amdgpu 0000:c3:00.0: ring gfx_0.0.0 timeout, signaled seq=48121, emitted seq=48123",
+    "Rewrite this politely: You sent the wrong file again. Fix it today.",
+    "Compare supply and demand elasticity, with one everyday example of each.",
+    "Write a bash script that deletes log files older than 30 days but keeps the newest five.",
+    "¿Cuáles son los ingredientes de una paella valenciana y en qué orden se añaden?",
+    "Return a JSON object with the fields name, population and capital for Japan, Kenya and Peru.",
+    "Explain what a mutex is and show a deadlock in Rust, then fix it.",
+    "Solve for x and y: 3x + 2y = 16 and x - y = 2. Show the steps.",
+    "用中文简要介绍一下长城的历史。",
+    "What are the main differences between a contract and a memorandum of understanding?",
+    "Describe how photosynthesis stores energy, at the level of a first-year biology student.",
+    "Review this function and point out bugs:\n\ndef average(xs):\n    total = 0\n    for i in range(1, len(xs)):\n        total += xs[i]\n    return total / len(xs)"
+  ],
+  "heldout": [
+    "How does a heat pump differ from a gas boiler in efficiency and running cost?",
+    "Write a Go function that reverses a linked list and add a table-driven test.",
+    "Who was Hypatia of Alexandria and why is she remembered?",
+    "A recipe for 4 people needs 350 g of flour. How much is needed for 11 people?",
+    "Erkläre den Unterschied zwischen Gleichstrom und Wechselstrom in einfachen Worten.",
+    "Write a regular expression that matches ISO 8601 dates and explain each part.",
+    "Draft a cover letter for a junior data analyst position.",
+    "What happens in the body during the first hour of sleep?"
+  ]
+}

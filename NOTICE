@@ -1,0 +1,30 @@
+NemoChonk native engine
+Copyright 2026 BeebroxAI
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Credits
+
+The engine was built for the 3.0-bit EXL3 quantization of NemoChonk Flash 422B
+A24B made by Mia's AI Lab (Mia-AiLab, https://huggingface.co/Mia-AiLab).
+The EXL3 format is from ExLlamaV3 by turboderp
+(https://github.com/turboderp-org/exllamav3).
+The drafter head is from jayleaton
+(https://huggingface.co/jayleaton/NemoChonk-Flash-422B-A24B-EXL3-TensorFold).
+The base model is by Mistral AI
+(https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview).
+
+Not under the Apache License
+
+- scripts/chat_template.jinja is unchanged from
+  https://huggingface.co/mrfakename/NemoChonk-Flash-422B-A24B-Preview-HF and is
+  under the Mistral 5 Ecosystem Open-Weight License
+  (mistral-5-ecosystem.md in the licence folder).
+- The HumanEval tasks in results/humaneval-p42.json are from
+  https://github.com/openai/human-eval, Copyright (c) OpenAI, MIT License
+  (human-eval-MIT.txt in the licence folder).
+- The release archive contains Python, ROCm and other libraries under their
+  own licences. README.md in the licence folder lists them.
+
+The licence folder is deploy/licenses in the repository and licenses in the
+release archive. The model files are not included and have Mistral's licence.

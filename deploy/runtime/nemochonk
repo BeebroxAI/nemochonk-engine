@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Starts the server; its process becomes this one. Options: --host (default 0.0.0.0), --port (default 8731).
+# NEMO_MODEL_DIR is the model folder (default ~/models/nemochonk-full), NEMO_MAX_SEQ the context (default 1048576).
+here="$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")"
+unset LD_LIBRARY_PATH  # it would go before the libraries of this folder
+exec "$here/python/bin/python3.12" -I "$here/scripts/native_server.py" "$@"

@@ -1,0 +1,17 @@
+{
+  "model": "Mia-AiLab/NemoChonk-Flash-422B-A24B-Preview-EXL3-3.0bpw",
+  "layer": 5,
+  "position": 0,
+  "devices": {
+    "trunk": 0,
+    "resident_expert_ranks": [0, 1],
+    "halo": 2,
+    "halo_expert": 16
+  },
+  "transport": "host-staged",
+  "steps": 3,
+  "comparison": {
+    "absolute": 0.002,
+    "relative": 0.03
+  }
+}
